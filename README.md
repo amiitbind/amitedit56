@@ -17,7 +17,7 @@
 - 🎓 BCA Student  
 - 🧠 Learning **DSA + OOP + AI Fundamentals**  
 - 💻 Skills in **C++**, **Python**, **Web Development**
-- 🌐 I build **Real-World-Project**, **animated websites**, and **logic-based projects**  
+- 🌐 I build **Real-World-Project**, **animated website**, and **logic-based projects**  
 - 🚀 Always learning & improving  
 
 ---
