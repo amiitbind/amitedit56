@@ -46,7 +46,7 @@
 ### 🔹 **Personal Portfolio Website**
 Responsive animated portfolio using HTML + CSS.
 
-🔗 **Live:** https://amitedit56.github.io/codedAmit/  
+🔗 **Live:** https://amitedit56.github.io/Portfolio/  
 🔗 **Repo:** https://github.com/amitedit56/codedAmit  
 
 ### 🔹 **Ticket Reservation Console App**
