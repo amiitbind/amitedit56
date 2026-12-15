@@ -46,8 +46,8 @@
 ### 🔹 **Personal Portfolio Website**
 Responsive animated portfolio using HTML + CSS.
 
-🔗 **Live:** https://amitedit56.github.io/Portfolio/  
-🔗 **Repo:** https://github.com/amitedit56/codedAmit  
+🔗 **Live:** https://amiitbind.github.io/Portfolio/  
+🔗 **Repo:** https://github.com/amiitbind/codedAmit  
 
 ### 🔹 **Ticket Reservation Console App**
 Menu-driven C++ project demonstrating OOP + Logic building.
