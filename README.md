@@ -91,7 +91,7 @@ Menu-driven C++ project demonstrating OOP + Logic building.
 <a href="https://www.linkedin.com/in/amit-bind-ba305a331/">
   <img src="https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
-<a href="https://github.com/amitedit56">
+<a href="https://github.com/amiitbind">
   <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white">
 </a>
 <a href="https://www.geeksforgeeks.org/user/amitbind03/">
